@@ -2,6 +2,8 @@
 
 Classify movie-review excerpts as negative, neutral, or positive using a PyTorch LSTM or TF-IDF + Logistic Regression, plus a fine-tuned DistilBERT experiment with an inference speed benchmark. A React website (Review Reader) sends reviews to a FastAPI backend.
 
+**Live demo:** https://review-reader-nc0e.onrender.com (free hosting, so the first load after a quiet period can take about a minute)
+
 ## Quick start
 
 From this folder, after the model files are in `backend/` (see below):
